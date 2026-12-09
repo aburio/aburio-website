@@ -1,11 +1,11 @@
 ---
 title: Quick-commerce as a service API
 org: Gorillas
-period: 2022 - 2023
-role: Lead Product Manager
+period: 2021 - 2023
+role: Senior, then Lead Product Manager
 phase: from-scratch
 order: 2
-summary: An API that lets grocery retailers offer delivery in minutes through Gorillas' stores and riders. I initiated it and took it to market with Jumbo and Monoprix.
+summary: An API that lets grocery retailers offer delivery in minutes through Gorillas' stores and riders. I initiated it and launched it with Jumbo.
 figure: Built in 2 months
 tags: ["0→1", "API", "Go-to-market"]
 stack: ["Node.js", "Express.js", "Swagger", "PostgreSQL", "RabbitMQ", "AWS"]
@@ -24,4 +24,4 @@ I initiated the project and led it with partners, operations, marketing and tech
 
 ## The result
 
-Built in 2 months, and launched with Jumbo in the Netherlands and Monoprix in France.
+Built in 2 months and launched with Jumbo in the Netherlands, on one warehouse. The project ended after Getir acquired Gorillas.

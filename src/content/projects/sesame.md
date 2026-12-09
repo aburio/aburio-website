@@ -6,7 +6,7 @@ role: Co-founder
 phase: from-scratch
 order: 3
 summary: A connected terminal that lets brands engage visitors at events, with the software to run it remotely. Built at Luseed, the bootstrapped startup I co-founded.
-figure: 300+ events
+figure: 300+ events, 750k+ users
 tags: ["0→1", "Hardware", "Founder"]
 cover:
   alt: A visitor holds a Sesame printout and a phone next to the terminal's red buzzer
@@ -26,4 +26,4 @@ As co-founder, I led a designer, two developers and a sheet metal partner, from 
 
 ## The result
 
-Total, PMU and Orange used Sesame at 300+ events. Luseed was bootstrapped and profitable, and we closed it by choice in 2020 when the model stopped scaling.
+Total, PMU and Orange used Sesame at 300+ events, reaching 750k+ users. Luseed was bootstrapped and profitable, and we closed it by choice in 2020 when the model stopped scaling.

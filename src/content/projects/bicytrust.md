@@ -44,7 +44,7 @@ Bike insurance is usually sold online, days after the purchase, through long for
 
 ## What I did
 
-I designed and built the platform as the first product and tech hire: four web apps and a partner API. I led the design, wrote a good part of the code, and worked with our partner shops on the go-to-market. AI agents and low-code workflows automate our operations.
+I designed and built the platform as the first product and tech hire: four web apps and a partner API. I led the design, wrote a good part of the code, and worked with our partner shops on the go-to-market. AI analyses invoices and pictures to extract their data and check it is consistent across each subscription.
 
 ## The result
 

@@ -2,7 +2,7 @@
 title: Automated replenishment
 org: Frichti
 period: 2021 - 2023
-role: Lead Product Manager
+role: Senior, then Lead Product Manager
 phase: scaled
 order: 1
 summary: I rebuilt the algorithm that orders stock for every warehouse, and the tool around it, so the supply team could trust it.
