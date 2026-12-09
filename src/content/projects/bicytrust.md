@@ -12,7 +12,7 @@ figures:
   - value: 600+
     label: partner bike shops
   - value: 4.6/5
-    label: on Trustpilot
+    label: on Trustpilot, 320+ reviews
   - value: 4 apps
     label: and a partner API
 tags: ["0→1", "Insurtech", "B2B2C"]
@@ -48,4 +48,4 @@ I designed and built the platform as the first product and tech hire: four web a
 
 ## The result
 
-600+ partner bike shops use the platform today. Customers rate Bicytrust 4.6/5 on Trustpilot, mostly for how quick and simple signing up is.
+600+ partner bike shops use the platform today. Customers rate Bicytrust 4.6/5 on Trustpilot across 320+ reviews, mostly for how quick and simple signing up is.
