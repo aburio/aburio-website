@@ -12,7 +12,7 @@ figures:
   - value: 600+
     label: partner bike shops
   - value: 4.6/5
-    label: on Trustpilot
+    label: on Trustpilot, 320+ reviews
   - value: 4 apps
     label: and a partner API
 tags: ["0→1", "Insurtech", "B2B2C"]
@@ -44,8 +44,8 @@ Bike insurance is usually sold online, days after the purchase, through long for
 
 ## What I did
 
-I designed and built the platform as the first product and tech hire: four web apps and a partner API. I led the design, wrote a good part of the code, and worked with our partner shops on the go-to-market. AI agents and low-code workflows automate our operations.
+I designed and built the platform as the first product and tech hire: four web apps and a partner API. I led the design, wrote a good part of the code, and worked with our partner shops on the go-to-market. AI analyses invoices and pictures to extract their data and check it is consistent across each subscription.
 
 ## The result
 
-600+ partner bike shops use the platform today. Customers rate Bicytrust 4.6/5 on Trustpilot, mostly for how quick and simple signing up is.
+600+ partner bike shops use the platform today. Customers rate Bicytrust 4.6/5 on Trustpilot across 320+ reviews, mostly for how quick and simple signing up is.
