@@ -2,7 +2,7 @@
 title: Warehouse mobile app
 org: Frichti
 period: 2021 - 2023
-role: Lead Product Manager
+role: Senior, then Lead Product Manager
 phase: scaled
 order: 2
 summary: Picking speed looked fine on average. Field observation showed new hires needed three weeks to get there, so I redesigned the picking screen around them.
